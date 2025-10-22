@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | [Challenge Name Here]</title>
+
+  <!-- Connection to the CSS file -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Connection to the JavaScript file -->
+  <script src="script.js" defer></script>
+</head>
+
+<body class="dark-theme">
+
+  <header class="d-flex just-c-sb">
+    <div>
+      <h1 class="color-w-text">Social Media Dashboard</h1>
+      <p class="color-gray400-text">Total Followers: 23,004</p>
+    </div>
+
+    <div class="d-flex gap-1r align-i-center switch-container">
+      <label class="switch" for="toggle">
+        <input type="checkbox" id="toggle">
+        <span class="slider"></span>
+      </label>
+      <label class="color-gray400-text toggle-text font-w-700 tr-a-03s-ea" for="toggle">Dark Mode</label>
+    </div>
+  </header>
+
+  <main class="d-flex flex-column gap-3r">
+    <section class="d-grid grid-t-c-4-1fr gap-2r">
+      <!-- Facebook card -->
+      <div class="d-flex just-c-center align-i-center flex-column card facebook-card gap-1r">
+        <div class="d-flex gap-05r">
+          <img src="images/icon-facebook.svg" alt="">
+          <span class="color-gray400-text">@nathanf</span>
+        </div>
+
+        <div class="d-flex flex-column align-i-center">
+          <h1 class="color-w-text big-text">1987</h1>
+          <p class="lett-sp-5 color-gray400-text">FOLLOWERS</p>
+        </div>
+
+        <div class="d-flex align-i-center gap-05r">
+          <img src="images/icon-up.svg" alt="">
+          <span class="color-green500 font-w-700">12 Today</span>
+        </div>
+      </div>
+
+      <!-- Twitter card -->
+      <div class="d-flex just-c-center align-i-center flex-column card twitter-card gap-1r">
+        <div class="d-flex gap-05r">
+          <img src="images/icon-twitter.svg" alt="">
+          <span class="color-gray400-text">@nathanf</span>
+        </div>
+
+        <div class="d-flex flex-column align-i-center">
+          <h1 class="color-w-text big-text">1044</h1>
+          <p class="lett-sp-5 color-gray400-text">FOLLOWERS</p>
+        </div>
+
+        <div class="d-flex align-i-center gap-05r">
+          <img src="images/icon-up.svg" alt="">
+          <span class="color-green500 font-w-700">99 Today</span>
+        </div>
+      </div>
+
+      <!-- Instagram card -->
+      <div class="d-flex just-c-center align-i-center flex-column card instagram-card gap-1r">
+        <div class="d-flex align-i-center gap-05r">
+          <img src="images/icon-instagram.svg" alt="">
+          <span class="color-gray400-text">@realnathanf</span>
+        </div>
+
+        <div class="d-flex flex-column align-i-center">
+          <h1 class="color-w-text big-text">11k</h1>
+          <p class="lett-sp-5 color-gray400-text">FOLLOWERS</p>
+        </div>
+
+        <div class="d-flex gap-05r align-i-center">
+          <img src="images/icon-up.svg" alt="">
+          <span class="color-green500 font-w-700">1099 Today</span>
+        </div>
+      </div>
+
+      <!-- YouTube card -->
+      <div class="d-flex just-c-center align-i-center flex-column card youtube-card gap-1r">
+        <div class="d-flex align-i-center gap-05r">
+          <img src="images/icon-youtube.svg" alt="">
+          <span class="color-gray400-text">Nathan F.</span>
+        </div>
+
+        <div class="d-flex flex-column align-i-center">
+          <h1 class="color-w-text big-text">8239</h1>
+          <p class="lett-sp-5 color-gray400-text">SUBSCRIBERS</p>
+        </div>
+
+        <div class="d-flex gap-05r align-i-center">
+          <img src="images/icon-down.svg" alt="">
+          <span class="color-red500 font-w-700">144 Today</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="d-flex flex-column gap-2r">
+      <div>
+        <h2 class="color-w-text">Overview - Today</h2>
+      </div>
+
+      <div class="d-grid grid-t-c-4-1fr gap-2r">
+
+        <div class="d-flex flex-column gap-1r card">
+          <div class="d-flex just-c-sb">
+            <span class="color-gray400-text font-w-700">Page Views</span>
+            <img src="images/icon-facebook.svg" alt="">
+          </div>
+
+          <div class="d-flex just-c-sb">
+            <h2 class="color-w-text">87</h2>
+            <div class="d-flex align-i-center gap-05r">
+              <img src="images/icon-up.svg" alt="">
+              <span class="color-green500 font-w-700 font-s-14">3%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex flex-column gap-1r card">
+          <div class="d-flex just-c-sb">
+            <span class="color-gray400-text font-w-700">Likes</span>
+            <img src="images/icon-facebook.svg" alt="">
+          </div>
+
+          <div class="d-flex just-c-sb">
+            <h2 class="color-w-text">52</h2>
+            <div class="d-flex align-i-center gap-05r">
+              <img src="images/icon-down.svg" alt="">
+              <span class="color-red500 font-w-700 font-s-14">2%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex flex-column gap-1r card">
+          <div class="d-flex just-c-sb">
+            <span class="color-gray400-text font-w-700">Likes</span>
+            <img src="images/icon-instagram.svg" alt="">
+          </div>
+
+          <div class="d-flex just-c-sb">
+            <h2 class="color-w-text">5462</h2>
+            <div class="d-flex align-i-center gap-05r">
+              <img src="images/icon-up.svg" alt="">
+              <span class="color-green500 font-w-700 font-s-14">2257%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex flex-column gap-1r card">
+          <div class="d-flex just-c-sb">
+            <span class="color-gray400-text font-w-700">Profile Views</span>
+            <img src="images/icon-instagram.svg" alt="">
+          </div>
+
+          <div class="d-flex just-c-sb align-i-center">
+            <h2 class="color-w-text">52k</h2>
+            <div class="d-flex align-i-center gap-05r">
+              <img src="images/icon-up.svg" alt="">
+              <span class="color-green500 font-w-700 font-s-14">1375%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex flex-column gap-1r card">
+          <div class="d-flex just-c-sb">
+            <span class="color-gray400-text font-w-700">Retweets</span>
+            <img src="images/icon-twitter.svg" alt="">
+          </div>
+
+          <div class="d-flex just-c-sb">
+            <h2 class="color-w-text">117</h2>
+            <div class="d-flex align-i-center gap-05r">
+              <img src="images/icon-up.svg" alt="">
+              <span class="color-green500 font-w-700 font-s-14">303%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex flex-column gap-1r card">
+          <div class="d-flex just-c-sb">
+            <span class="color-gray400-text font-w-700">Likes</span>
+            <img src="images/icon-twitter.svg" alt="">
+          </div>
+
+          <div class="d-flex just-c-sb">
+            <h2 class="color-w-text">507</h2>
+            <div class="d-flex align-i-center gap-05r">
+              <img src="images/icon-up.svg" alt="">
+              <span class="color-green500 font-w-700 font-s-14">553%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex flex-column gap-1r card">
+          <div class="d-flex just-c-sb">
+            <span class="color-gray400-text font-w-700">Likes</span>
+            <img src="images/icon-youtube.svg" alt="">
+          </div>
+
+          <div class="d-flex just-c-sb">
+            <h2 class="color-w-text">107</h2>
+            <div class="d-flex align-i-center gap-05r">
+              <img src="images/icon-down.svg" alt="">
+              <span class="color-red500 font-w-700 font-s-14">19%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex flex-column gap-1r card">
+          <div class="d-flex just-c-sb">
+            <span class="color-gray400-text font-w-700">Total Views</span>
+            <img src="images/icon-youtube.svg" alt="">
+          </div>
+
+          <div class="d-flex just-c-sb">
+            <h2 class="color-w-text">1407</h2>
+            <div class="d-flex align-i-center gap-05r">
+              <img src="images/icon-down.svg" alt="">
+              <span class="color-red500 font-w-700 font-s-14">12%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+  </main>
+
+</body>
+
+</html>
